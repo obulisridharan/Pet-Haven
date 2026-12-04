@@ -1,0 +1,18 @@
+# Maven build files
+target/
+
+# Environment and secrets
+.env
+.env.*
+*.properties
+
+# IDE settings
+.vscode/
+
+# Logs
+*.log
+
+# Java compiled files
+*.class
+
+run-project.bat
